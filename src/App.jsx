@@ -38,8 +38,8 @@ console.log(a1);
     <div className=''>
     <Sidebar category={a1} selectedBrands={selectedBrands} setSelectedBrands={setSelectedBrands}/>
     </div>
-    <div className='h-auto grid grid-cols-1 lg:grid-cols-3 md:grid-cols-2 gap-4 m-auto  mx-xl-auto mt-4 p-md-5 items-center wrap-normal'>
-    <ProductList search={search}/>
+    <div className='my-6 mx-auto'>
+     <ProductList search={search}/>
     </div>
     </div>
     <div>
